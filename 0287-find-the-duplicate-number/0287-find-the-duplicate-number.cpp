@@ -1,15 +1,17 @@
 class Solution {
 public:
     int findDuplicate(vector<int>& nums) {
-        unordered_map<int,int> mpp;
-        for (int i=0;i<nums.size();i++)
-        mpp[nums[i]]++;
-
-        for (auto it :mpp)
+        int slow = 0, fast = 0;
+        do {
+            slow = nums[slow];
+            fast = nums[nums[fast]]; // fast advances twice in one iteration
+        } while (slow != fast);
+        int slow2 = 0;
+        while(slow!=slow2)
         {
-            if(it.second > 1)
-            return it.first;
+            slow=nums[slow];
+            slow2=nums[slow2];
         }
-        return -1;
+        return slow;
     }
 };
