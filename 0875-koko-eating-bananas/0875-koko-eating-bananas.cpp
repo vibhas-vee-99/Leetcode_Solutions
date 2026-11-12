@@ -6,7 +6,7 @@ long long calculate(vector<int>& piles, int hour)
     long long totalhours=0;
     for (int i=0;i<piles.size();i++)
     {
-        totalhours=totalhours+ceil((double)piles[i]/(double)hour);
+       totalhours += (piles[i] + hour - 1) / hour;
     }
     return totalhours;
 }
