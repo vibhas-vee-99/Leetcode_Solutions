@@ -1,35 +1,47 @@
+// Speed up input/output operations for competitive programming / LeetCode
+static const int _ = []() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+    return 0;
+}();
+
 class Solution {
 public:
-
-long long calculate(vector<int>& piles, int hour)
-{
-    long long totalhours=0;
-    for (int i=0;i<piles.size();i++)
-    {
-       totalhours += (piles[i] + hour - 1) / hour;
-    }
-    return totalhours;
-}
     int minEatingSpeed(vector<int>& piles, int h) {
-        int low=1;
-        int high=*max_element(piles.begin(),piles.end());
-        int ans =high;
-
-        while(low<=high)
-        {
-            int mid=low+(high-low)/2;
-            long long totalhours=calculate(piles,mid);
-
-            if(totalhours<=h)
-            {
-                ans =mid;
-                high=mid-1;
-            }
-            else 
-            {
-                low=mid+1;
+        int low = 1;
+        int high = 0;
+        
+        // Find the maximum element manually
+        for (int pile : piles) {
+            if (pile > high) {
+                high = pile;
             }
         }
-        return low;
+
+        int ans = high;
+
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+            long long totalHours = 0;
+
+            // Calculate total hours using pure integer math with early exit
+            for (int pile : piles) {
+                totalHours += (pile + mid - 1) / mid;
+                
+                // Early exit: if hours already exceed 'h', stop checking
+                if (totalHours > h) {
+                    break;
+                }
+            }
+
+            if (totalHours <= h) {
+                ans = mid;
+                high = mid - 1; // Try a smaller speed on the left
+            } else {
+                low = mid + 1;  // Too slow, search on the right
+            }
+        }
+
+        return ans;
     }
 };
