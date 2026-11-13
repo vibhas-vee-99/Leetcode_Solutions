@@ -4,9 +4,9 @@ public:
         int n=h.size();
         int l=0; 
         int r=n-1;
-        long long temp=1;
-        long long diff=0;
-        long long maxi1=0,maxi2=0;
+        int temp=1;
+        int diff=0;
+        int maxi1=0,maxi2=0;
 
         while(l<=r)
         {
