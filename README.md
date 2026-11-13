@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0287-find-the-duplicate-number](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 | [0287-find-the-duplicate-number](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
 ## Binary Search
 |  |
@@ -40,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
