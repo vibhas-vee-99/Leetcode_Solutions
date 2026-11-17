@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -56,4 +57,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0189-rotate-array) |
+## String
+|  |
+| ------- |
+| [0344-reverse-string](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0344-reverse-string) |
 <!---LeetCode Topics End-->
