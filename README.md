@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [3046-split-the-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/3046-split-the-array) |
 ## Sliding Window
 |  |
 | ------- |
@@ -61,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0344-reverse-string) |
+## Hash Table
+|  |
+| ------- |
+| [3046-split-the-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/3046-split-the-array) |
+## Counting
+|  |
+| ------- |
+| [3046-split-the-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/3046-split-the-array) |
 <!---LeetCode Topics End-->
