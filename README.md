@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3046-split-the-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/3046-split-the-array) |
 ## Sliding Window
 |  |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/0875-koko-eating-bananas) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -70,4 +72,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3046-split-the-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/3046-split-the-array) |
+## Sorting
+|  |
+| ------- |
+| [2089-find-target-indices-after-sorting-array](https://github.com/vibhas-vee-99/Leetcode_Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 <!---LeetCode Topics End-->
